@@ -22,6 +22,12 @@ Part of coding plan are listed below:
 * Write test case.
 * **Submit evaluation.**
 
+##### June 12 - June 25
+* Implement low-level arithmetic operations between different
+* structures in C level
+* Wrapper these functions in R level
+* Design generic functions to handle vary conditions.
+* Add sufficient test case
 ...
 
 
